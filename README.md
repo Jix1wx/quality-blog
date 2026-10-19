@@ -11,8 +11,8 @@ Practical guides and real-world experience from quality engineers. Covering 8D, 
 
 - [AI Quality Management](https://8d.wiki/software/)
 - [8D Report Generator](https://8d.wiki/app/)
-- [Failure Analysis Library](https://8d.wiki/failure/)
-- [Quality Templates](https://8d.wiki/8d-templates/)
+- [Failure Analysis Library](https://8d.wiki/failure-cases/)
+- [Quality Templates](https://8d.wiki/8d-report-template/)
 
 ---
 Built with [8d.wiki](https://8d.wiki) — Free AI 8D Report Generator
